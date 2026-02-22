@@ -1,0 +1,15 @@
+export const Colors = {
+  primaryBlue: '#003478',
+  primaryGold: '#F2A900',
+  darkText: '#1A1A2E',
+  secondaryText: '#6B7280',
+  background: '#F8F9FA',
+  cardWhite: '#FFFFFF',
+  surfaceBorder: '#E5E7EB',
+  successGreen: '#10B981',
+  errorRed: '#EF4444',
+  messageBubbleReceived: '#F0F0F0',
+  white: '#FFFFFF',
+  black: '#000000',
+  transparent: 'transparent',
+} as const;
